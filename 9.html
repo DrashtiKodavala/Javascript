@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 9. Write a JavaScript program to compute the sum of the two given integers, If the sum is in the range 50..80 return 65 other wise return 80. -->
+    <p id="res"></p>    
+
+</body>
+<script>
+    let res = document.querySelector("#res");
+
+    let num1 = prompt("Enter 1st number:");
+    let num2 = prompt("Enter 2nd number:");
+
+    num1 = Number(num1);
+    num2 = Number(num2);
+
+    let sum = num1 + num2;
+    if(sum >= 50 && sum <= 80){
+        res.innerText = "65";
+    }else{
+        res.innerText = "80";
+    } 
+
+</script>
+</html>
+

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 7. Write a JavaScript program to find a value which is nearest to 100 from two different given integer values.  -->
+    <p id="res"></p>
+</body>
+<script>
+
+    let res = document.querySelector("#res");
+
+    let inputString = prompt("Enter a Numbers:"); 
+    let target = Number(prompt("Enter a Target"));
+
+    let num = inputString.split(',').map(Number);
+
+    const nearestValue = num.reduce((prev, curr) => {
+        return Math.abs(prev - target) < Math.abs(curr - target) ? prev : curr;
+    });
+
+    res.innerText = "Target: " + target + " , Nearest Number: " + nearestValue;
+
+
+</script>
+</html>
+

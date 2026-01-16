@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 11. Write a JavaScript program to check whether a given string contains equal number of p's and t's.   -->
+    
+<p id="res"></p>
+
+</body>
+<script>
+    let res = document.querySelector("#res");
+
+    let str = prompt("Enter a string: ");
+
+    str = str.toLowerCase();
+
+    const pCount = str.split("p").length - 1;
+    const tCount = str.split("t").length - 1;
+
+    res.innerText =  pCount === tCount;
+</script>
+</html>
+

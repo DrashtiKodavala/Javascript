@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 15. Write a JavaScript program to find the maximum possible sum of some of its k consecutive numbers (numbers that follow each other in order.) of a given array of positive integers.  -->
+    
+<p id="res"></p>
+</body>
+<script>
+let res = document.querySelector("#res");
+
+function maxSubarraySum(arr, k) {
+    if (arr.length < k) return "Null"; 
+
+    let maxSum = 0;
+    let tempSum = 0;
+
+    for (let i = 0; i < k; i++) {
+        maxSum += arr[i];
+    }
+
+    tempSum = maxSum;
+
+    for (let i = k; i < arr.length; i++) {
+        tempSum = tempSum + arr[i] - arr[i - k];
+        maxSum = Math.max(maxSum, tempSum);
+    }
+
+    return maxSum;
+}
+
+let inputStr = prompt("Enter a Numbers:");
+let numbers = inputStr.split(',').map(Number);
+
+let k = Number(prompt("Enter Size:"));
+
+let finalMax = maxSubarraySum(numbers, k);
+res.innerText = finalMax;
+
+
+</script>
+</html>
+

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>absolute difference</title>
+</head>
+<body>
+<!-- 2. Write a JavaScript program to get the difference between a given number and 13, if the number is greater than 13 return double the absolute difference. -->
+    
+<p id="res"></p>
+
+</body>
+<script>
+    let res = document.querySelector("#res");
+
+    let num1 = prompt("Enter First Number:");
+    let num2 = prompt("Enter Second Number:");
+
+    let difference = Math.abs(num2 - num1);
+    let finalValue;
+
+    if (num2 > num1) {
+        finalValue = difference * 2;
+        res.innerText = finalValue;
+    } else {
+        finalValue = difference;
+        res.innerText = finalValue;
+    }
+</script>
+</html>

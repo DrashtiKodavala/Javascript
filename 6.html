@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>checkString</title>
+</head>
+<body>
+<!-- 6. Write a JavaScript program to check whether a string "Script" presents at 5th (index 4) position in a given string, if "Script" presents in the string return the string without "Script" otherwise return the original one -->
+    <p id="res"></p>
+</body>
+<script>
+    let res = document.querySelector("#res");
+    
+    let str = prompt("Enter a string:");
+    if (str.length < 10) {
+        res.innerText = str;
+    } else {
+        let checkword = str.substring(4, 10);
+
+        if (checkword === "Script") {
+            res.innerText = str.substring(0, 4) + str.substring(10);
+        } else {
+            res.innerText = str;
+        }
+    }
+    
+</script>
+</html>
+
+ 

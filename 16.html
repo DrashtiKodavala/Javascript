@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 16. Write a JavaScript program to find the maximal difference between any two adjacent elements of a given array of integers -->
+    
+<p id="res"></p>
+</body>
+<script>
+    let res = document.querySelector("#res");
+
+    let inputStr = prompt("Enter a Numbers:");
+    let numbers = inputStr.split(',').map(Number);
+
+    let findAdjacentDifferences = (arr) => {
+        const differences = [];
+        for (let i = 1; i < arr.length; i++) {
+            const difference = arr[i] - arr[i - 1]; 
+            differences.push(difference);
+        }
+        return differences;
+    }
+
+    const adjacentDifferences = findAdjacentDifferences(numbers);
+
+    res.innerText = adjacentDifferences.join(', ');
+    res.innerText =  adjacentDifferences;
+</script>
+</html>

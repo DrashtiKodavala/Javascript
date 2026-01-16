@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leap Year</title>
+</head>
+<body>
+<!-- 1. Write a JavaScript program to determine whether a given year is a leap year in the Gregorian calendar.  -->
+ 
+<p id="year"></p>    
+
+</body>
+<script>
+    let res = document.querySelector("#year");
+
+    let Year = prompt("Enter Year : ");
+    Year = Number(Year);
+    
+    if(Year % 4 === 0 && Year % 100 !== 0 || (Year % 400 === 0)){
+        res.innerText = Year + " is leap year";
+    }else{
+        res.innerText = Year + " is not leap year";
+    }  
+      
+</script>
+</html>

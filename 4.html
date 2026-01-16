@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String</title>
+</head>
+<body>
+<!-- 4. Write a JavaScript program to create a new string from a given string taking the last 3 characters and added at both the front and back. The string length must be 3 or more.   -->
+    <p id="res"></p>
+</body>
+<script>
+    let res = document.querySelector("#res");
+
+    let str = prompt("Enter a string");
+    let str1 = str.slice(-3);
+        if(str.length >= 3){
+            let str3 = str1 + str + str1;
+            res.innerText = str3;
+        }else{
+            res.innerText = "String length is not enough";
+        } 
+
+</script>
+</html>
+

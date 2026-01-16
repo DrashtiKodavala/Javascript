@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>stdMarks</title>
+</head>
+<body>
+<!-- 8. Write a JavaScript program to check the total marks of a student in various examinations. The student will get A+ grade if the total marks are in the range 89..100 inclusive, if the examination is "Final-exam." the student will get A+ grade and total marks must be greater than or equal to 90. Return true if the student get A+ grade or false otherwise. -->
+    
+<p id="res"></p>
+
+</body>
+<script>
+    let res = document.querySelector("#res");
+
+    let marks = Number(prompt("Enter Marks:"));
+    let isFinalStr = prompt("Is this a final exam? (yes/no)");
+
+    let isFinalExam = (isFinalStr.toLowerCase() === "yes");
+
+    const checkGrade = (marks, isFinalExam) => {
+        if (isFinalExam) {
+            return marks >= 90;
+        } else {
+            return marks >= 89 && marks <= 100;
+        }
+    };
+
+    let result = checkGrade(marks, isFinalExam);
+
+    if (result) {
+        res.innerText = "true";
+    } else {
+        res.innerText = "false";
+    }
+</script>
+</html>
+

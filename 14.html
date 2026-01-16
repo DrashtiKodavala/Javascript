@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 14. Write a JavaScript program to create a new string from a given string, removing the first and last characters of the string if the first or last character are 'P'. Return the original string if the condition is not satisfied.  -->
+    
+<p id="res"></p>
+</body>
+<script>
+    let res = document.querySelector("#res");
+
+    let str = prompt("Enter a String");
+    let start = 0;
+        let end = str.length; 
+        if(str.startsWith("P") || str.startsWith("p")){
+            start = 1;
+        }
+
+        if (str.endsWith('P') || str.endsWith('p')) {
+            end = end - 1;
+        }
+
+         res.innerText =  str.substring(start, end);
+</script>
+</html>
+

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 17. Write a JavaScript program to switch case of the minimum possible number of letters to make a given string written in the upper case or in the lower case. Fox example "Write" will be write and "PHp" will be "PHP" -->
+<p id="res"></p>    
+
+</body>
+<script>
+    let res = document.querySelector("#res");
+    let str = prompt("Enter a string:");
+
+    let upperCaseCount = 0;
+    let lowerCaseCount = 0;
+
+        for(let i=0; i< str.length; i++){
+            if(str[i] === str[i].toUpperCase()){
+                upperCaseCount++;
+            }else{
+                lowerCaseCount++;
+            }
+        }
+
+        if(upperCaseCount > lowerCaseCount){
+            res.innerText =  str.toUpperCase();
+        }else{
+            res.innerText =  str.toLowerCase();
+        }
+
+</script>
+</html>
+

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 10. Write a JavaScript program to check from two given integers whether one of them is 8 or their sum or difference is 8.  -->
+    <p id="res"></p>    
+
+</body>
+<script>
+    let res = document.querySelector("#res");
+
+    let num1 = prompt("Enter 1st number:");
+    let num2 = prompt("Enter 2nd number:");
+
+    num1 = Number(num1);
+    num2 = Number(num2);
+
+    if(num1 == 8 || num2 === 8 || (num1 + num2 === 8) || Math.abs(num1 - num2) === 8){
+        res.innerText = "True";
+    }else{
+        res.innerText = "False";
+    }
+
+</script>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 5. Write a JavaScript program to check whether three given integer values are in the range 50..99 (inclusive). Return true if one or more of them are in the said range -->
+    <p id="res"></p>    
+
+</body>
+<script>
+    let res = document.querySelector("#res");
+
+    let num1 = prompt("Enter 1st Number");
+    let num2 = prompt("Enter 2nd Number");
+    let num3 = prompt("Enter 3rd Number");
+
+    num1 = Number(num1);
+    num2 = Number(num2);    
+    num3 = Number(num3);    
+
+    if((num1 >= 50 && num1 <= 99)||
+        (num2 >= 50 && num2 <= 99)||
+        (c >= 50 && num3 <= 99)){
+        res.innerText = "True";
+    }else{
+        res.innerText = "False";
+    }
+</script>
+</html>
+
